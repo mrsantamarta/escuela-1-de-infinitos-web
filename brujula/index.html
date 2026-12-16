@@ -382,7 +382,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 
 <script>
 {
-  const now = Date.now(), fin = Date.parse('2026-12-17T00:00:00+01:00'), cierre = Date.parse('2026-12-22T23:59:59+01:00');
+  const now = Date.now(), fin = Date.parse('2026-12-17T10:00:00+01:00'), cierre = Date.parse('2026-12-22T23:59:59+01:00');
   const $ = id => document.getElementById(id);
   if (now >= fin && now <= cierre) {
     $('amount').textContent = '397 €';
