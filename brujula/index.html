@@ -122,10 +122,9 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;paddi
 .areas span{border:1.5px solid var(--navy);border-radius:999px;padding:5px 14px;font-weight:700;font-size:.9rem;color:var(--navy);background:var(--card)}
 .quote{font-family:'Instrument Serif',serif;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;margin:26px 0 0}
 .silvia{margin-top:56px;background:var(--navy);color:var(--sand);border-radius:28px;padding:34px;display:grid;gap:12px}
-@media(min-width:860px){.silvia{grid-template-columns:auto 1fr;align-items:center;gap:30px}}
 .silvia .tag{font-family:Anton,sans-serif;text-transform:uppercase;font-size:2.2rem;color:var(--salmon);line-height:1}
 .silvia p{margin:0;font-size:1.12rem}
-.smsgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;align-items:start}.smsgs img{width:100%;border-radius:16px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.25)}@media(max-width:520px){.smsgs{grid-template-columns:1fr}}
+.sgrid{display:grid;gap:22px;margin-top:20px;align-items:start}@media(min-width:760px){.sgrid{grid-template-columns:1fr 300px;gap:30px}}.smsgs{display:grid;gap:14px;max-width:440px;width:100%;margin:0 auto}.smsgs img{width:100%;border-radius:16px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .svideo{position:relative;width:100%;max-width:300px;margin:0 auto;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:var(--ink);box-shadow:10px 10px 0 var(--coral)}.svideo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* precio */
 .price{background:var(--card);border-radius:32px;padding:44px 26px;text-align:center;box-shadow:0 30px 80px rgba(1,38,47,.12);border:3px solid var(--coral)}
@@ -309,15 +308,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       </div>
     </div>
     <div class="silvia reveal">
-      <div class="svideo"><iframe src="https://www.youtube-nocookie.com/embed/_aY8_NKxYnI?rel=0&modestbranding=1&playsinline=1" title="Testimonio de Silvia sobre La Brújula" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
       <div>
         <span class="tag">Silvia</span>
         <p style="margin-top:14px">En 2025 hizo el proceso de acompañamiento. El objetivo que eligió al terminarlo: tener su propio taller de cerámica.</p>
-        <p style="margin-top:10px">A mediados de 2026 me escribió para contarme que ya lo tenía. Estos son sus mensajes:</p>
+        <p style="margin-top:10px">A mediados de 2026 me escribió para contarme que ya lo tenía. Estos son sus mensajes y su testimonio:</p>
+      </div>
+      <div class="sgrid">
         <div class="smsgs">
+          <img src="img/silvia-mensaje-2.webp" alt="Mensaje de WhatsApp de Silvia: Hola María, gracias por preguntar, estoy con el taller de cerámica muy contenta" loading="lazy">
           <img src="img/silvia-mensaje-1.webp" alt="Mensaje de WhatsApp de Silvia con una foto de su espacio de trabajo" loading="lazy">
-          <img src="img/silvia-mensaje-2.webp" alt="Mensaje de WhatsApp de Silvia: estoy con el taller de cerámica muy contenta" loading="lazy">
         </div>
+        <div class="svideo"><iframe src="https://www.youtube-nocookie.com/embed/_aY8_NKxYnI?rel=0&modestbranding=1&playsinline=1" title="Testimonio de Silvia sobre La Brújula" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
       </div>
     </div>
   </div>
