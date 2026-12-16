@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Brújula · Un año acompañada para cumplir tu objetivo · María Santamarta</title>
+<meta name="description" content="Mira la clase «Este año sí» y entra en La Brújula: un año acompañada para cumplir el objetivo que llevas años posponiendo.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="La Brújula · Este año sí">
+<meta property="og:description" content="Un año acompañada para cumplir el objetivo que llevas años posponiendo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#F12600;--coral-deep:#C21E00;--coral-soft:#FFE3DA;--salmon:#FF8A70;--sky:#BADDF9;--mist:#EAF4FC;--navy:#1E5564;--ink:#01262F;--sand:#FBF3E8;--card:#FFFDF9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.narrow{max-width:860px}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.03;margin:0}
+h1{font-size:clamp(2.7rem,8.6vw,5.4rem)}
+h2{font-size:clamp(2.3rem,7vw,4.2rem)}
+h3{font-size:clamp(1.35rem,3.6vw,1.7rem)}
+.a{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;text-transform:none;color:var(--coral)}
+.dark .a{color:var(--salmon)}
+.kicker{display:inline-block;font-weight:700;font-size:.95rem;color:var(--coral-deep);margin:0 0 12px}
+.dark .kicker{color:var(--salmon)}
+section{padding:88px 0}
+.lead{font-size:1.2rem;line-height:1.55;max-width:50ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--coral);color:#fff;text-decoration:none;font-weight:700;font-size:1.12rem;border-radius:999px;padding:18px 34px;box-shadow:0 6px 0 var(--coral-deep);transition:transform .15s,box-shadow .15s;text-align:center}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--coral-deep)}
+.btn:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
+.btn.sm{font-size:.92rem;padding:10px 18px;box-shadow:0 4px 0 var(--coral-deep)}
+.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:30px}
+.cta-row small{font-size:.95rem;opacity:.85}
+.hidden{display:none!important}
+.dark{background:var(--ink);color:var(--sand)}
+.mist{background:var(--mist)}
+.grid{display:grid;gap:18px}
+@media(min-width:780px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border-radius:24px;padding:28px}
+.card p{margin:0}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(251,243,232,.93);backdrop-filter:blur(8px);border-bottom:1px solid rgba(1,38,47,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 22px}
+.logo{font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:1.1rem}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--sky) 0%,var(--mist) 60%,var(--sand) 100%);padding:40px 0 76px}
+.pill{display:inline-block;background:var(--coral);color:#fff;font-weight:700;border-radius:999px;padding:8px 18px;font-size:.95rem}
+.hero h1{margin-top:20px;max-width:17ch}
+.hero .sub{font-size:clamp(1.15rem,3vw,1.4rem);margin:18px 0 0;max-width:46ch}
+.video{position:relative;margin-top:34px;border-radius:26px;overflow:hidden;background:var(--ink);box-shadow:0 24px 60px rgba(1,38,47,.25),12px 12px 0 var(--coral);aspect-ratio:16/9}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.poster{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-decoration:none;color:var(--sand);background:radial-gradient(circle at 30% 30%,var(--navy),var(--ink))}
+.poster b{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2rem,7vw,4rem);line-height:1}
+.play{width:84px;height:84px;border-radius:50%;background:var(--coral);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(241,38,0,.25)}
+.play::after{content:"";border-left:26px solid #fff;border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:6px}
+.vlink{display:inline-block;margin-top:14px;font-size:.92rem}
+/* pains */
+.pains{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:16px}
+@media(min-width:780px){.pains{grid-template-columns:repeat(3,1fr)}}
+.pains li{background:var(--card);border-radius:22px;padding:56px 26px 26px;position:relative;font-size:1.1rem;font-weight:500;line-height:1.45}
+.pains li::before{content:"“";position:absolute;left:22px;top:-6px;font-family:'Instrument Serif',serif;font-size:6rem;color:var(--coral);line-height:1}
+.pains li:nth-child(2){transform:rotate(.8deg)}.pains li:nth-child(1){transform:rotate(-.8deg)}
+.reframe{margin-top:44px;display:grid;gap:24px;align-items:center}
+@media(min-width:860px){.reframe{grid-template-columns:1fr 1fr}}
+.reframe .big{font-family:'Instrument Serif',serif;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.1;margin:0}
+.forces{display:grid;gap:12px}
+.forces div{border-radius:18px;padding:18px 20px}
+.forces b{display:block;font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.25rem}
+/* ahora/despues */
+.vs{display:grid;gap:18px;margin-top:36px}
+@media(min-width:780px){.vs{grid-template-columns:1fr 1fr}}
+.vs .card h3{margin-bottom:16px}
+.vs ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.vs li{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:1.05rem}
+.vs .now{background:var(--coral-soft)}.vs .now h3{color:var(--coral-deep)}.vs .now li::before{content:"−";color:var(--coral-deep);font-weight:700}
+.vs .then li::before{content:"✓";color:var(--navy);font-weight:700}.vs .then h3{color:var(--navy)}
+/* pasos */
+.steps{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:18px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{background:rgba(251,243,232,.07);border:1px solid rgba(251,243,232,.18);border-radius:24px;padding:28px}
+.steps .n{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;border:2px solid var(--salmon);color:var(--salmon);font-family:Anton,sans-serif;font-size:1.5rem;margin-bottom:18px}
+.steps h3{margin-bottom:10px}
+.steps p{margin:0;color:#DCE6E9}
+.method{display:grid;gap:30px;margin-top:56px;align-items:center}
+@media(min-width:860px){.method{grid-template-columns:.8fr 1.2fr}}
+.harada{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:320px;margin:0 auto}
+.harada span{aspect-ratio:1;border-radius:14px;background:rgba(251,243,232,.08);border:1px solid rgba(251,243,232,.25);display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;color:#C8D6DA}
+.harada .c{background:var(--coral);border:0;color:#fff;font-family:Anton,sans-serif;font-weight:400;font-size:1rem;text-transform:uppercase;text-align:center;line-height:1.05}
+.levels{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:18px}
+@media(min-width:700px){.levels{grid-template-columns:repeat(4,1fr)}}
+.levels span{border-radius:12px;padding:10px 12px;font-weight:700;font-size:.92rem}
+/* roadmap */
+.road{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:14px}
+@media(min-width:960px){.road{grid-template-columns:repeat(5,1fr)}}
+.road li{background:var(--card);border-radius:20px;padding:22px;border-top:6px solid var(--coral)}
+.road li:nth-child(2){border-top-color:var(--salmon)}.road li:nth-child(3){border-top-color:var(--sky)}.road li:nth-child(4){border-top-color:var(--navy)}.road li:nth-child(5){border-top-color:var(--ink)}
+.road small{display:block;font-weight:700;font-size:.85rem;color:var(--coral-deep)}
+.road b{display:block;font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.3rem;line-height:1.1;margin:6px 0 8px}
+.promise{font-family:'Instrument Serif',serif;font-size:clamp(1.6rem,4.4vw,2.4rem);line-height:1.15;margin:44px 0 0;max-width:34ch}
+/* incluye */
+.inc{display:grid;gap:40px;align-items:start}
+@media(min-width:900px){.inc{grid-template-columns:1fr 1fr}}
+.checks{list-style:none;margin:26px 0 0;padding:0}
+.checks li{display:grid;grid-template-columns:30px 1fr;gap:8px;padding:16px 0;border-bottom:1px solid rgba(1,38,47,.15);font-size:1.08rem}
+.checks li::before{content:"✓";font-weight:700;color:var(--coral)}
+.checks strong{display:block}
+.for{display:grid;gap:16px}
+.for ul{margin:12px 0 0;padding-left:20px}
+.for li{margin-bottom:10px}
+/* maria */
+.story{display:grid;gap:44px;align-items:center}
+@media(min-width:900px){.story{grid-template-columns:.8fr 1.2fr}}
+.photo{position:relative;max-width:440px;margin:0 auto;width:100%}
+.photo::before{content:"";position:absolute;inset:0;transform:translate(14px,14px);background:var(--coral);border-radius:999px 999px 26px 26px}
+.photo img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 26px 26px;border:4px solid var(--sand)}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.areas span{border:1.5px solid var(--navy);border-radius:999px;padding:5px 14px;font-weight:700;font-size:.9rem;color:var(--navy);background:var(--card)}
+.quote{font-family:'Instrument Serif',serif;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15;margin:26px 0 0}
+.silvia{margin-top:56px;background:var(--navy);color:var(--sand);border-radius:28px;padding:34px;display:grid;gap:12px}
+@media(min-width:860px){.silvia{grid-template-columns:auto 1fr;align-items:center;gap:30px}}
+.silvia .tag{font-family:Anton,sans-serif;text-transform:uppercase;font-size:2.2rem;color:var(--salmon);line-height:1}
+.silvia p{margin:0;font-size:1.12rem}
+.smsgs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;align-items:start}.smsgs img{width:100%;border-radius:16px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.25)}@media(max-width:520px){.smsgs{grid-template-columns:1fr}}
+.svideo{position:relative;width:100%;max-width:300px;margin:0 auto;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:var(--ink);box-shadow:10px 10px 0 var(--coral)}.svideo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+/* precio */
+.price{background:var(--card);border-radius:32px;padding:44px 26px;text-align:center;box-shadow:0 30px 80px rgba(1,38,47,.12);border:3px solid var(--coral)}
+.price .amount{font-family:Anton,sans-serif;font-size:clamp(5rem,20vw,8.5rem);line-height:1;color:var(--coral);margin:12px 0}
+.price .note{font-weight:700;font-size:1.08rem;max-width:44ch;margin:0 auto}
+.price .plazos{margin:10px 0 0}
+.price ul{list-style:none;padding:0;margin:26px auto 30px;max-width:520px;text-align:left;display:grid;gap:8px}
+.price li{display:grid;grid-template-columns:24px 1fr;gap:6px}
+.price li::before{content:"✓";color:var(--coral);font-weight:700}
+/* faq */
+details{border-bottom:1px solid rgba(1,38,47,.2);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:700;font-size:1.12rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--coral);font-size:1.6rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:12px 0 0;max-width:62ch}
+footer{background:var(--ink);color:var(--sand);padding:34px 0;font-size:.9rem;border-top:1px solid rgba(251,243,232,.12)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+.center{text-align:center}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="logo">María Santamarta</span>
+    <a class="btn sm js-pay" href="https://www.mariasantamarta.com/pago_brujula">Entrar en La Brújula</a>
+  </div>
+</header>
+
+<main>
+<!-- 1 HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="pill">Clase grabada «Este año sí» · Gratis</span>
+    <h1>Un año acompañada para cumplir el objetivo que llevas años <span class="a">posponiendo</span></h1>
+    <p class="sub">Mira la clase. Si te resuena, en La Brújula lo trabajamos juntas durante todo 2027.</p>
+    <div class="video">
+      <iframe src="https://www.youtube-nocookie.com/embed/CcKM2_9TQec?rel=0&modestbranding=1&playsinline=1" title="Clase «Este año sí» con María Santamarta" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+    <a class="vlink" href="https://youtu.be/CcKM2_9TQec" target="_blank" rel="noopener">¿No se ve el vídeo? Ábrelo en YouTube</a>
+    <div class="cta-row">
+      <a class="btn js-pay" href="https://www.mariasantamarta.com/pago_brujula">Quiero entrar en La Brújula</a>
+      <small class="js-price-line">297 € hasta hoy a las 23:59 · luego 397 € hasta el 22 de diciembre</small>
+    </div>
+  </div>
+</section>
+
+<!-- 2 PROBLEMA -->
+<section>
+  <div class="wrap">
+    <p class="kicker reveal">¿Te suena?</p>
+    <h2 class="reveal">Te lo prometes cada <span class="a">diciembre</span></h2>
+    <ul class="pains">
+      <li class="reveal">Te prometes una hora para lo tuyo y, sin darte cuenta, se te va con el móvil en la mano.</li>
+      <li class="reveal">«Empiezo el lunes.» Y siempre hay algo o alguien antes que tú.</li>
+      <li class="reveal">Arrancas con todo y a mitad de semana ya lo has dejado. Luego queda la culpa.</li>
+    </ul>
+    <div class="reframe">
+      <div class="reveal">
+        <p class="big">No te falta fuerza de voluntad. Te falta saber qué hacer cuando algo tira de ti hacia lo de siempre.</p>
+      </div>
+      <div class="forces reveal">
+        <div style="background:var(--card)"><b>La fuerza</b>Tu decisión: el destino al que quieres llegar.</div>
+        <div style="background:var(--coral-soft)"><b style="color:var(--coral-deep)">La contrafuerza</b>Lo que te devuelve a lo conocido cada vez que te mueves. No desaparece: se aprende a seguir con ella.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 AHORA / DESPUES -->
+<section class="mist">
+  <div class="wrap">
+    <p class="kicker reveal">Lo que cambia</p>
+    <h2 class="reveal">De ir a <span class="a">trompicones</span> a sostenerlo</h2>
+    <div class="vs">
+      <div class="card now reveal"><h3>Ahora</h3><ul>
+        <li><span>Tienes deseos, pero no un plan que aguante una mala semana.</span></li>
+        <li><span>Empiezas por lo más difícil y te desinflas.</span></li>
+        <li><span>Cada promesa rota te quita confianza en ti.</span></li>
+        <li><span>Repites el mismo patrón año tras año.</span></li>
+      </ul></div>
+      <div class="card then reveal"><h3>Con La Brújula</h3><ul>
+        <li><span>Un objetivo tuyo, con un para qué que te mueve de verdad.</span></li>
+        <li><span>Empiezas por lo que puedes cumplir y subes el reto cuando toca.</span></li>
+        <li><span>Cumples tu palabra y vuelves a confiar en ti.</span></li>
+        <li><span>Sabes volver al rumbo cada vez que te desvías.</span></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 COMO FUNCIONA -->
+<section class="dark">
+  <div class="wrap">
+    <p class="kicker reveal">Cómo funciona</p>
+    <h2 class="reveal">Tres pasos, un <span class="a">año</span></h2>
+    <ol class="steps">
+      <li class="reveal"><span class="n">1</span><h3>Eliges un objetivo tuyo</h3><p>Con un para qué que te mueva de verdad, no con lo que «te toca» a tu edad.</p></li>
+      <li class="reveal"><span class="n">2</span><h3>Empiezas por lo que puedes cumplir</h3><p>Promesas pequeñas primero. Cada una cumplida es carburante, y el reto sube cuando vuelves a confiar en ti.</p></li>
+      <li class="reveal"><span class="n">3</span><h3>Lo sostienes acompañada</h3><p>Mentorías, grupo y revisión para volver al rumbo cada vez que la vida se ponga por medio.</p></li>
+    </ol>
+    <div class="method">
+      <div class="harada reveal" role="img" aria-label="Cuadro Harada: tu objetivo en el centro y ocho áreas alrededor">
+        <span>Área</span><span>Área</span><span>Área</span><span>Área</span><span class="c">Tu<br>objetivo</span><span>Área</span><span>Área</span><span>Área</span><span>Área</span>
+      </div>
+      <div class="reveal">
+        <h3>El método Harada, con estrategia</h3>
+        <p class="lead" style="margin-top:12px;color:#DCE6E9">Un objetivo central y ocho áreas que lo sostienen. Nadie implementa 64 cosas de golpe: ordeno tus hábitos para que sepas qué soltar, por dónde empezar y cuándo subir de nivel.</p>
+        <div class="levels">
+          <span style="background:var(--sand);color:var(--ink)">Hábitos que se sueltan</span>
+          <span style="background:var(--sky);color:var(--ink)">Dificultad inicial</span>
+          <span style="background:var(--salmon);color:var(--ink)">Dificultad intermedia</span>
+          <span style="background:var(--coral);color:#fff">Dificultad avanzada</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 TU AÑO -->
+<section>
+  <div class="wrap">
+    <p class="kicker reveal">Tu 2027</p>
+    <h2 class="reveal">Tu año en <span class="a">La Brújula</span></h2>
+    <ol class="road">
+      <li class="reveal"><small>Enero</small><b>Deseo y mapa</b>Eliges tu objetivo y quitas antes de poner.</li>
+      <li class="reveal"><small>Febrero y marzo</small><b>Sembrar</b>Empiezas por los hábitos que puedes sostener.</li>
+      <li class="reveal"><small>Abril a junio</small><b>Subir de nivel</b>Más reto cuando ya hay confianza.</li>
+      <li class="reveal"><small>Julio a septiembre</small><b>Revisión</b>Ajustas y empiezas un segundo ciclo, sin volver a cero.</li>
+      <li class="reveal"><small>Octubre a diciembre</small><b>Nueva identidad</b>Eres la persona que lo sostiene.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6 INCLUYE + PARA QUIEN -->
+<section class="mist">
+  <div class="wrap inc">
+    <div class="reveal">
+      <p class="kicker">Qué incluye</p>
+      <h2>Todo lo que te <span class="a">sostiene</span></h2>
+      <ul class="checks">
+        <li><span><strong>Un año entero de acompañamiento</strong>De enero a diciembre de 2027.</span></li>
+        <li><span><strong>Mentorías en grupo</strong>Semanales al principio y mensuales en la segunda parte del año. Quedan grabadas.</span></li>
+        <li><span><strong>WhatsApp cada semana</strong>Para tus dudas y preguntas, sin esperar a la siguiente sesión.</span></li>
+        <li><span><strong>Comunidad en Skool</strong>Con materiales complementarios para cada etapa.</span></li>
+        <li><span><strong>Una mentora que lo ha vivido</strong>Trabajo con visualización y estados de consciencia, y recalibración continua.</span></li>
+      </ul>
+    </div>
+    <div class="for reveal">
+      <p class="kicker">¿Es para ti?</p>
+      <div class="card"><h3 style="color:var(--navy)">Es para ti si…</h3><ul>
+        <li>Tienes un objetivo que lleva años mudándose de lista en lista.</li>
+        <li>Te desinflas a la segunda semana porque tu plan solo funcionaba si la vida se portaba bien.</li>
+        <li>Ya probaste la fuerza, las agendas bonitas y los chutes de motivación.</li>
+        <li>Quieres dejar de faltar a tu palabra y volver a confiar en ti.</li>
+        <li>Tu objetivo es personal, de salud, profesional o de negocio.</li>
+      </ul></div>
+      <div class="card" style="background:var(--coral-soft)"><h3 style="color:var(--coral-deep)">Mejor no, si…</h3><ul>
+        <li>Buscas un resultado rápido sin cambiar ningún hábito.</li>
+        <li>Quieres que alguien te motive cada día en vez de recuperar tu propio poder.</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 QUIEN / PRUEBA -->
+<section>
+  <div class="wrap">
+    <div class="story">
+      <div class="photo reveal"><img src="img/maria.webp" alt="María Santamarta sonriendo en la playa, con vestido coral" width="900" height="901" loading="lazy"></div>
+      <div class="reveal">
+        <p class="kicker">Quién te acompaña</p>
+        <h2>Hace un año me prometía <span class="a">mucho</span> y cumplía <span class="a">poco</span></h2>
+        <p class="lead" style="margin-top:18px">Soy María Santamarta. Fui responsable de recursos humanos, salté a emprender y pasé años posponiendo mi propio negocio. En 2026 cambié seis áreas de mi vida con seis promesas pequeñas.</p>
+        <div class="areas"><span>Movimiento</span><span>Comida</span><span>Orden</span><span>Pantalla</span><span>Agenda</span><span>Descanso</span></div>
+        <p class="quote">«Nada de esto lo conseguí solo con más fuerza de voluntad. Cambió mi identidad.»</p>
+      </div>
+    </div>
+    <div class="silvia reveal">
+      <div class="svideo"><iframe src="https://www.youtube-nocookie.com/embed/_aY8_NKxYnI?rel=0&modestbranding=1&playsinline=1" title="Testimonio de Silvia sobre La Brújula" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <div>
+        <span class="tag">Silvia</span>
+        <p style="margin-top:14px">En 2025 hizo el proceso de acompañamiento. El objetivo que eligió al terminarlo: tener su propio taller de cerámica.</p>
+        <p style="margin-top:10px">A mediados de 2026 me escribió para contarme que ya lo tenía. Estos son sus mensajes:</p>
+        <div class="smsgs">
+          <img src="img/silvia-mensaje-1.webp" alt="Mensaje de WhatsApp de Silvia con una foto de su espacio de trabajo" loading="lazy">
+          <img src="img/silvia-mensaje-2.webp" alt="Mensaje de WhatsApp de Silvia: estoy con el taller de cerámica muy contenta" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 PRECIO -->
+<section id="precio" class="mist">
+  <div class="wrap narrow">
+    <div class="price reveal">
+      <p class="kicker">Tu inversión</p>
+      <h2 style="font-size:clamp(2rem,6vw,3rem)">Entra en <span class="a">La Brújula</span></h2>
+      <p class="amount" id="amount">297 €</p>
+      <p class="note" id="note">Precio especial hasta hoy, 16 de diciembre, a las 23:59 (España). Desde mañana, 397 € hasta el 22 de diciembre.</p>
+      <p class="plazos" id="plazos">Puedes pagarlo en 3 plazos con Klarna o PayPal.</p>
+      <ul id="incl">
+        <li>Un año de acompañamiento, de enero a diciembre de 2027</li>
+        <li>Mentorías grabadas, WhatsApp semanal y comunidad en Skool</li>
+        <li>El método Harada adaptado a tu ritmo</li>
+      </ul>
+      <a class="btn js-pay" href="https://www.mariasantamarta.com/pago_brujula">Quiero entrar en La Brújula</a>
+      <p id="closed" class="hidden">Las inscripciones están cerradas. Escríbenos en la <a href="https://chat.whatsapp.com/KX6jE4FpVEm3t5OKXdz9AD" target="_blank" rel="noopener">comunidad de WhatsApp</a> si quieres entrar en la próxima edición.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9 FAQ -->
+<section>
+  <div class="wrap narrow">
+    <p class="kicker reveal">Tus dudas</p>
+    <h2 class="reveal">Lo que te estás <span class="a">preguntando</span></h2>
+    <div style="margin-top:26px">
+      <details><summary>¿Me va a llevar mucho tiempo?</summary><p>No más del que ya tienes. Se trata de meterlo en tu día a día, empezando por poco.</p></details>
+      <details><summary>Ya probé otras cosas y no me funcionaron</summary><p>¿Qué te faltó: seguimiento, compañía o bajarlo a tu semana real? Aquí tienes las tres durante un año.</p></details>
+      <details><summary>¿Y si lo vuelvo a dejar?</summary><p>Que lo dejaras antes no significa que no puedas. Significa que nada te sostenía cuando se puso difícil.</p></details>
+      <details><summary>No sé si invertir en esto</summary><p>Piensa en lo que te cuesta repetir otro año igual. Y si te ayuda, puedes pagarlo en 3 plazos con Klarna o PayPal.</p></details>
+      <details><summary>¿Y si no puedo conectarme en directo?</summary><p>Las mentorías quedan grabadas, y las dudas de la semana las resuelves por WhatsApp.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 10 CIERRE -->
+<section class="dark center">
+  <div class="wrap narrow reveal">
+    <p class="kicker">Entres o no</p>
+    <h2>Cumple hoy una promesa <span class="a">pequeña</span></h2>
+    <p class="lead" style="margin:22px auto 32px">Algo que puedas empezar en las próximas 24 horas. Y si quieres sostenerla todo el año, te acompaño.</p>
+    <a class="btn js-pay" href="https://www.mariasantamarta.com/pago_brujula">Quiero entrar en La Brújula</a>
+    <p style="margin-top:26px;font-size:.95rem;opacity:.85">¿Dudas? Escríbenos en la <a href="https://chat.whatsapp.com/KX6jE4FpVEm3t5OKXdz9AD" target="_blank" rel="noopener">comunidad de WhatsApp</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 María Santamarta · Sintropía</span>
+    <span><a href="https://www.mariasantamarta.com/privacidad" target="_blank" rel="noopener">Política de privacidad</a> · <a href="https://instagram.com/soymariasantamarta" target="_blank" rel="noopener">Instagram</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  const now = Date.now(), fin = Date.parse('2026-12-17T00:00:00+01:00'), cierre = Date.parse('2026-12-22T23:59:59+01:00');
+  const $ = id => document.getElementById(id);
+  if (now >= fin && now <= cierre) {
+    $('amount').textContent = '397 €';
+    $('note').textContent = 'Hasta el 22 de diciembre a las 23:59 (España). Ese día se cierra.';
+    document.querySelectorAll('.js-price-line').forEach(e => e.textContent = '397 € hasta el 22 de diciembre · 3 plazos con Klarna o PayPal');
+  } else if (now > cierre) {
+    $('amount').textContent = 'Cerrado';
+    ['note','plazos','incl'].forEach(i => $(i).classList.add('hidden'));
+    document.querySelectorAll('.js-pay,.js-price-line').forEach(e => e.classList.add('hidden'));
+    $('closed').classList.remove('hidden');
+  }
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 }) : null;
+  document.querySelectorAll('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+}
+</script>
+</body>
+</html>
