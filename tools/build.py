@@ -78,30 +78,38 @@ function render(){
     else if (b.kind === 'click') b.node.onclick = get(vals, b.path);
   }
   for (const f of fors) {
-    f.rendered.forEach(el => el.remove());
-    f.rendered = [];
-    const list = vals[f.tpl.dataset.for] || [];
-    list.forEach(item => {
-      const scope = Object.assign({}, vals, { [f.tpl.dataset.as]: item });
-      const frag = f.tpl.content.cloneNode(true);
-      const els = [];
-      frag.childNodes.forEach(c => els.push(c));
-      const walker = document.createTreeWalker(frag, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
-      let n = walker.currentNode;
-      while (n) {
-        if (n.nodeType === 3 && n.nodeValue.includes('{{')) n.nodeValue = fill(n.nodeValue, scope);
-        else if (n.nodeType === 1) {
-          for (const a of Array.from(n.attributes)) if (a.value.includes('{{')) n.setAttribute(a.name, fill(a.value, scope));
-          if (n.dataset.click) n.onclick = get(scope, n.dataset.click);
+    const list = get(vals, f.tpl.dataset.for) || [];
+    if (f.items.length !== list.length) {
+      f.items.forEach(it => it.els.forEach(el => el.remove()));
+      f.items = list.map(() => {
+        const frag = f.tpl.content.cloneNode(true);
+        const els = Array.from(frag.childNodes);
+        const bs = [];
+        const walker = document.createTreeWalker(frag, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
+        let n = walker.currentNode;
+        while (n) {
+          if (n.nodeType === 3 && n.nodeValue.includes('{{')) bs.push({ kind: 'text', node: n, tpl: n.nodeValue });
+          else if (n.nodeType === 1) {
+            for (const a of Array.from(n.attributes)) if (a.value.includes('{{')) bs.push({ kind: 'attr', node: n, name: a.name, tpl: a.value });
+            if (n.dataset.click) bs.push({ kind: 'click', node: n, path: n.dataset.click });
+          }
+          n = walker.nextNode();
         }
-        n = walker.nextNode();
+        f.tpl.parentNode.insertBefore(frag, f.tpl);
+        return { els, bs };
+      });
+    }
+    list.forEach((item, i) => {
+      const scope = Object.assign({}, vals, { [f.tpl.dataset.as]: item });
+      for (const b of f.items[i].bs) {
+        if (b.kind === 'text') b.node.nodeValue = fill(b.tpl, scope);
+        else if (b.kind === 'attr') b.node.setAttribute(b.name, fill(b.tpl, scope));
+        else if (b.kind === 'click') b.node.onclick = get(scope, b.path);
       }
-      f.tpl.parentNode.insertBefore(frag, f.tpl);
-      f.rendered.push(...els);
     });
   }
 }
-fors = collect(document.getElementById('app')).map(t => ({ tpl: t, rendered: [] }));
+fors = collect(document.getElementById('app')).map(t => ({ tpl: t, items: [] }));
 render();
 '''.replace('__SCRIPT__', script)
 
