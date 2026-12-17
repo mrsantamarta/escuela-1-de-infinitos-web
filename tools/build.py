@@ -23,10 +23,14 @@ def inline_import(m):
     return COMPS[name].replace('{{size}}', size).replace('{{color}}', color)
 
 helmet = main[main.index('<helmet>') + 8:main.index('</helmet>')]
+helmet = re.sub(r'<link rel="preconnect"[^>]*>\s*', '', helmet)
+helmet = re.sub(r'<link href="https://fonts.googleapis.com[^>]*>', '<link rel="stylesheet" href="fonts/fonts.css">', helmet)
+if 'googleapis' in helmet: sys.exit('quedan fuentes de Google')
 body = main[main.index('</helmet>') + 9:main.index('</x-dc>')]
 script = main[main.index('class Component'):main.rindex('</script>')]
 
 body = re.sub(r'<dc-import[^>]*></dc-import>', inline_import, body)
+body = body.replace('<a href="#" style="color: #BADDF9">Términos</a> · <a href="#" style="color: #BADDF9">Privacidad</a>', '<a href="legal.html#aviso" style="color: #BADDF9">Aviso legal</a> · <a href="legal.html#condiciones" style="color: #BADDF9">Condiciones</a> · <a href="legal.html#privacidad" style="color: #BADDF9">Privacidad</a> · <a href="legal.html#cookies" style="color: #BADDF9">Cookies</a>')
 body = body.replace('{{impacto}}', "'Anton', sans-serif")
 
 ASSETS = {
@@ -122,7 +126,11 @@ html = f'''<!doctype html>
 <meta name="description" content="Convierte lo que has vivido en un programa online o híbrido con tu sello. Edición fundadora: empezamos el 19 de enero de 2027.">
 <meta property="og:title" content="Eres un elefante disfrazado de oveja · Escuela 1 de Infinitos">
 <meta property="og:description" content="Convierte lo que has vivido en un programa online o híbrido con tu sello.">
-<meta property="og:image" content="img/elefante-oveja.webp">
+<meta property="og:image" content="https://mrsantamarta.github.io/escuela-1-de-infinitos-web/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="img/logo.png">
 {helmet.strip()}
 <style>html{{scroll-behavior:smooth}}</style>
