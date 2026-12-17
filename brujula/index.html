@@ -337,7 +337,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <h2 style="font-size:clamp(2rem,6vw,3rem)">Entra en <span class="a">La Brújula</span></h2>
       <p class="amount" id="amount">297 €</p>
       <p class="note" id="note">Precio especial hasta hoy, 16 de diciembre, a las 23:59 (España). Desde mañana, 397 € hasta el 22 de diciembre.</p>
-      <p class="plazos" id="plazos">Puedes pagarlo en 3 plazos con Klarna o PayPal.</p>
+      <p class="plazos" id="plazos">Pago a plazos con Klarna o PayPal (disponible en España y Europa).</p>
       <ul id="incl">
         <li>Un año de acompañamiento, de enero a diciembre de 2027</li>
         <li>Mentorías grabadas, WhatsApp semanal y comunidad en Skool</li>
@@ -358,7 +358,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <details><summary>¿Me va a llevar mucho tiempo?</summary><p>No más del que ya tienes. Se trata de meterlo en tu día a día, empezando por poco.</p></details>
       <details><summary>Ya probé otras cosas y no me funcionaron</summary><p>¿Qué te faltó: seguimiento, compañía o bajarlo a tu semana real? Aquí tienes las tres durante un año.</p></details>
       <details><summary>¿Y si lo vuelvo a dejar?</summary><p>Que lo dejaras antes no significa que no puedas. Significa que nada te sostenía cuando se puso difícil.</p></details>
-      <details><summary>No sé si invertir en esto</summary><p>Piensa en lo que te cuesta repetir otro año igual. Y si te ayuda, puedes pagarlo en 3 plazos con Klarna o PayPal.</p></details>
+      <details><summary>No sé si invertir en esto</summary><p>Piensa en lo que te cuesta repetir otro año igual. Y si te ayuda, puedes pagarlo a plazos con Klarna o PayPal si estás en España o Europa.</p></details>
       <details><summary>¿Y si no puedo conectarme en directo?</summary><p>Las mentorías quedan grabadas, y las dudas de la semana las resuelves por WhatsApp.</p></details>
     </div>
   </div>
@@ -390,7 +390,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
   if (now >= fin && now <= cierre) {
     $('amount').textContent = '397 €';
     $('note').textContent = 'Hasta el 22 de diciembre a las 23:59 (España). Ese día se cierra.';
-    document.querySelectorAll('.js-price-line').forEach(e => e.textContent = '397 € hasta el 22 de diciembre · 3 plazos con Klarna o PayPal');
+    document.querySelectorAll('.js-price-line').forEach(e => e.textContent = '397 € hasta el 22 de diciembre · a plazos con Klarna o PayPal (España y Europa)');
   } else if (now > cierre) {
     $('amount').textContent = 'Cerrado';
     ['note','plazos','incl'].forEach(i => $(i).classList.add('hidden'));
