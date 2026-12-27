@@ -385,12 +385,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 
 <script>
 {
-  const now = Date.now(), fin = Date.parse('2026-12-17T10:00:00+01:00'), cierre = Date.parse('2026-12-22T23:59:59+01:00');
+  const now = Date.now(), fin = Date.parse('2026-12-17T10:00:00+01:00'), cierre = Date.parse('2026-12-31T23:59:59+01:00');
   const $ = id => document.getElementById(id);
   if (now >= fin && now <= cierre) {
     $('amount').textContent = '397 €';
-    $('note').textContent = 'Hasta el 22 de diciembre a las 23:59 (España). Ese día se cierra.';
-    document.querySelectorAll('.js-price-line').forEach(e => e.textContent = '397 € hasta el 22 de diciembre · a plazos con Klarna o PayPal (España y Europa)');
+    $('note').textContent = 'Hasta el 31 de diciembre a las 23:59 (España). Ese día se cierra.';
+    document.querySelectorAll('.js-price-line').forEach(e => e.textContent = '397 € hasta el 31 de diciembre · a plazos con Klarna o PayPal (España y Europa)');
   } else if (now > cierre) {
     $('amount').textContent = 'Cerrado';
     ['note','plazos','incl'].forEach(i => $(i).classList.add('hidden'));
