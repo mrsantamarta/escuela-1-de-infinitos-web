@@ -173,7 +173,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
     <a class="vlink" href="https://youtu.be/CcKM2_9TQec" target="_blank" rel="noopener">¿No se ve el vídeo? Ábrelo en YouTube</a>
     <div class="cta-row">
       <a class="btn js-pay" href="https://www.mariasantamarta.com/pago_brujula">Quiero entrar en La Brújula</a>
-      <small class="js-price-line">297 € hasta hoy a las 23:59 · luego 397 € hasta el 22 de diciembre</small>
+      <small class="js-price-line">Empezamos el sábado 2 de enero a las 19:00 (España) · 397 €, IVA incluido, hasta el 31 de diciembre</small>
     </div>
   </div>
 </section>
@@ -272,7 +272,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <p class="kicker">Qué incluye</p>
       <h2>Todo lo que te <span class="a">sostiene</span></h2>
       <ul class="checks">
-        <li><span><strong>Un año entero de acompañamiento</strong>De enero a diciembre de 2027.</span></li>
+        <li><span><strong>Un año entero de acompañamiento</strong>Empezamos el sábado 2 de enero a las 19:00 (España) y seguimos hasta diciembre de 2027.</span></li>
         <li><span><strong>Mentorías en grupo</strong>Semanales al principio y mensuales en la segunda parte del año. Quedan grabadas.</span></li>
         <li><span><strong>WhatsApp cada semana</strong>Para tus dudas y preguntas, sin esperar a la siguiente sesión.</span></li>
         <li><span><strong>Comunidad en Skool</strong>Con materiales complementarios para cada etapa.</span></li>
@@ -335,10 +335,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
     <div class="price reveal">
       <p class="kicker">Tu inversión</p>
       <h2 style="font-size:clamp(2rem,6vw,3rem)">Entra en <span class="a">La Brújula</span></h2>
-      <p class="amount" id="amount">297 €</p>
-      <p class="note" id="note">Precio especial hasta hoy, 16 de diciembre, a las 23:59 (España). Desde mañana, 397 € hasta el 22 de diciembre.</p>
+      <p class="amount" id="amount">397 €</p>
+      <p class="note" id="note">IVA incluido. Hasta el 31 de diciembre a las 23:59 (España). Ese día se cierra.</p>
       <p class="plazos" id="plazos">Pago a plazos con Klarna o PayPal (disponible en España y Europa).</p>
       <ul id="incl">
+        <li>Empezamos el sábado 2 de enero de 2027 a las 19:00 (España)</li>
         <li>Un año de acompañamiento, de enero a diciembre de 2027</li>
         <li>Mentorías grabadas, WhatsApp semanal y comunidad en Skool</li>
         <li>El método Harada adaptado a tu ritmo</li>
@@ -355,6 +356,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
     <p class="kicker reveal">Tus dudas</p>
     <h2 class="reveal">Lo que te estás <span class="a">preguntando</span></h2>
     <div style="margin-top:26px">
+      <details><summary>¿Cuándo empezamos?</summary><p>El sábado 2 de enero de 2027 a las 19:00, hora de España. En México son las 12:00; en Colombia y Perú, las 13:00; en Argentina y Chile, las 15:00.</p></details>
+      <details><summary>¿Qué pasa cuando pago?</summary><p>Te escribo yo en 24 horas con el acceso a Skool y al grupo de WhatsApp.</p></details>
       <details><summary>¿Me va a llevar mucho tiempo?</summary><p>No más del que ya tienes. Se trata de meterlo en tu día a día, empezando por poco.</p></details>
       <details><summary>Ya probé otras cosas y no me funcionaron</summary><p>¿Qué te faltó: seguimiento, compañía o bajarlo a tu semana real? Aquí tienes las tres durante un año.</p></details>
       <details><summary>¿Y si lo vuelvo a dejar?</summary><p>Que lo dejaras antes no significa que no puedas. Significa que nada te sostenía cuando se puso difícil.</p></details>
@@ -371,7 +374,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
     <h2>Cumple hoy una promesa <span class="a">pequeña</span></h2>
     <p class="lead" style="margin:22px auto 32px">Algo que puedas empezar en las próximas 24 horas. Y si quieres sostenerla todo el año, te acompaño.</p>
     <a class="btn js-pay" href="https://www.mariasantamarta.com/pago_brujula">Quiero entrar en La Brújula</a>
-    <p style="margin-top:26px;font-size:.95rem;opacity:.85">¿Dudas? Escríbenos en la <a href="https://chat.whatsapp.com/KX6jE4FpVEm3t5OKXdz9AD" target="_blank" rel="noopener">comunidad de WhatsApp</a>.</p>
+    <p style="margin-top:26px;font-size:.95rem;opacity:.85">¿Dudas? Escríbeme por <a href="https://instagram.com/soymariasantamarta" target="_blank" rel="noopener">Instagram</a> y te contesto yo.</p>
   </div>
 </section>
 </main>
@@ -389,8 +392,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
   const $ = id => document.getElementById(id);
   if (now >= fin && now <= cierre) {
     $('amount').textContent = '397 €';
-    $('note').textContent = 'Hasta el 31 de diciembre a las 23:59 (España). Ese día se cierra.';
-    document.querySelectorAll('.js-price-line').forEach(e => e.textContent = '397 € hasta el 31 de diciembre · a plazos con Klarna o PayPal (España y Europa)');
+    $('note').textContent = 'IVA incluido. Hasta el 31 de diciembre a las 23:59 (España). Ese día se cierra.';
+    document.querySelectorAll('.js-price-line').forEach(e => e.textContent = 'Empezamos el sábado 2 de enero a las 19:00 (España) · 397 €, IVA incluido, hasta el 31 de diciembre');
   } else if (now > cierre) {
     // María (29-dic-2026): la web no se cierra sola. Pasado el 31 solo se quita la fecha.
     $('amount').textContent = '397 €';
